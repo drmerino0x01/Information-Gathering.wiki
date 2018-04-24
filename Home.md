@@ -33,6 +33,11 @@ https://github.com/1N3/intruderpayloads ------ IntruderPayloads
 https://github.com/sans-dfir/sift-cli ----- SIFT
 "The SIFT Workstation is a group of free open-source incident response and forensic tools designed to perform detailed digital forensic examinations in a variety of settings. It can match any current incident response and forensic tool suite. SIFT demonstrates that advanced incident response capabilities and deep dive digital forensic techniques to intrusions can be accomplished using cutting-edge open-source tools that are freely available and frequently updated."
 
+https://github.com/frohoff/ysoserial ----- YSoSerial?
+"A proof-of-concept tool for generating payloads that exploit unsafe Java object deserialization."
+
+https://github.com/pwntester/ysoserial.net ----- YSoSerial.net
+"A proof-of-concept tool for generating payloads that exploit unsafe .NET object deserialization."
 
 
 
